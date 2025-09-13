@@ -1,0 +1,40 @@
+<div class="container py-5">
+  <div class="row justify-content-center g-4">
+    @for (item of getProfiles(); track $index) {
+      <div class="col-md-5 col-lg-4">
+        <a routerLink ="/people/{{item.id}}" class="text-decoration-none text-dark">
+          <div class="card shadow border-0 rounded-4 h-100">
+            <div class="card-body text-center">
+              
+              <!-- Profile Image -->
+              <img [src]="item.image"
+                   [alt]="item.firstName"
+                   class="rounded-circle mb-3 border border-3"
+                   width="110" height="110">
+
+              <!-- Name + Username -->
+              <h4 class="card-title mb-1">{{ item.firstName }} {{ item.lastName }}</h4>
+
+              <!-- Contact -->
+              <p class="mb-1"><strong>Email:</strong> {{ item.email }}</p>
+              <p class="mb-3"><strong>Phone:</strong> {{ item.phone }}</p>
+
+              <!-- Work -->
+              <p class="mb-1"><strong>Company:</strong> {{ item.company.name }}</p>
+              <p class="text-muted">{{ item.company.title }}</p>
+
+              <!-- Address -->
+              <p class="mb-3">
+                <strong>Location:</strong> {{ item.address.address }}
+              </p>
+
+              <!-- Role -->
+              <span class="badge bg-primary rounded-pill px-3 py-2">{{ item.role }}</span>
+
+            </div>
+          </div>
+        </a>
+      </div>
+    }
+  </div>
+</div>

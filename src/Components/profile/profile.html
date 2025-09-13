@@ -1,0 +1,48 @@
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-8"> <!-- Wider column for full profile -->
+      <div class="card shadow border-0 rounded-4 p-4">
+        <div class="card-body text-center">
+
+          <!-- Profile Image -->
+          <img src="{{item.image}}" 
+               alt="{{item.firstName}}" 
+               class="rounded-circle mb-4 border border-3" 
+               width="150" height="150">
+
+          <!-- Name -->
+          <h2 class="card-title mb-2">{{item.firstName}} {{item.lastName}}</h2>
+          <span class="badge bg-primary rounded-pill px-3 py-2 mb-4">{{item.role}}</span>
+
+          <hr>
+
+          <!-- Contact -->
+          <div class="mb-3">
+            <p class="mb-1"><strong>Email:</strong> {{item.email}}</p>
+            <p class="mb-1"><strong>Phone:</strong> {{item.phone}}</p>
+          </div>
+
+          <hr>
+
+          <!-- Work -->
+          <div class="mb-3">
+            <p class="mb-1"><strong>Company:</strong> {{item.company.name}}</p>
+            <p class="text-muted">{{item.company.title}}</p>
+          </div>
+
+          <hr>
+
+          <!-- Address -->
+          <div class="mb-3">
+            <p><strong>Location:</strong> {{item.address.address}}</p>
+          </div>
+          <div class="mb-3">
+<button routerLink="/people">Home</button>
+        </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
